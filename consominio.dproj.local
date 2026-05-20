@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2021/06/22 16:15:43.000.748,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2021/07/12 13:49:12.000.263,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2021/07/28 12:44:27.000.345,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.pas</Transaction>
+    <Transaction>2021/10/06 08:59:28.000.913,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.pas</Transaction>
+    <Transaction>2021/10/28 10:24:55.000.901,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.pas</Transaction>
+    <Transaction>2021/10/28 11:19:20.000.600,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.pas</Transaction>
+    <Transaction>2021/10/28 11:19:37.000.937,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.pas</Transaction>
+    <Transaction>2021/10/28 11:19:54.000.252,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.pas</Transaction>
+    <Transaction>2021/10/28 16:09:05.000.641,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.pas</Transaction>
+    <Transaction>2021/10/28 16:09:52.000.184,C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.fmx=C:\AULA\montar\condominio_start.fmx</Transaction>
+    <Transaction>2021/10/28 16:09:52.000.184,C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit5.pas=C:\AULA\montar\condominio_start.pas</Transaction>
+    <Transaction>2021/10/28 16:10:16.000.171,C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Project2.dproj=C:\AULA\montar\consominio.dproj</Transaction>
+    <Transaction>2021/10/28 16:40:35.000.486,=C:\AULA\montar\dm.pas</Transaction>
+    <Transaction>2021/10/28 16:40:48.000.144,=C:\AULA\montar\condominio_senha.pas</Transaction>
+    <Transaction>2021/10/28 16:40:58.000.942,=C:\AULA\montar\condominio_reserva.pas</Transaction>
+    <Transaction>2021/10/28 16:41:09.000.599,=C:\AULA\montar\condominio_menu.pas</Transaction>
+    <Transaction>2021/10/28 16:41:27.000.585,=C:\AULA\montar\condominio_lista.pas</Transaction>
+    <Transaction>2021/10/28 16:41:36.000.789,=C:\AULA\montar\condominio_abertura.pas</Transaction>
+    <Transaction>2021/10/28 16:52:47.000.508,=C:\AULA\montar\condominio_comuni.pas</Transaction>
+    <Transaction>2023/04/08 11:48:23.378,C:\AULA\Ambiente_teste\P_cuidadora\condominio_senha.pas=C:\condominio\condominio_senha.pas</Transaction>
+    <Transaction>2023/04/08 11:48:23.378,C:\AULA\Ambiente_teste\P_cuidadora\condominio_senha.fmx=C:\condominio\condominio_senha.fmx</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile iOSSimulator="iPhone5" Android="" Android64=""/>
+	</ActiveMobileDevice>
+	<BT_BuildType>AppStore</BT_BuildType>
+</BorlandProject>

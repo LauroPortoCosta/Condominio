@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{D9F04741-380D-4DF8-9ED7-21170BF91B42}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="condominiogv.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="consominio.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="condominiogv">
+        <MSBuild Projects="condominiogv.dproj"/>
+    </Target>
+    <Target Name="condominiogv:Clean">
+        <MSBuild Projects="condominiogv.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="condominiogv:Make">
+        <MSBuild Projects="condominiogv.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="consominio">
+        <MSBuild Projects="consominio.dproj"/>
+    </Target>
+    <Target Name="consominio:Clean">
+        <MSBuild Projects="consominio.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="consominio:Make">
+        <MSBuild Projects="consominio.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="condominiogv;consominio"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="condominiogv:Clean;consominio:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="condominiogv:Make;consominio:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
